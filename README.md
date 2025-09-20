@@ -1,0 +1,1 @@
+The above data was generated using MATLAB for analyzing the detection of signal defects in rolling bearings. The data is sourced from https://engineering.case.edu/bearingdatacenter/12k-drive-end-bearing-fault-data .
